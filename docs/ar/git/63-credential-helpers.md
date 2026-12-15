@@ -142,4 +142,4 @@ printf 'protocol=https\nhost=github.com\n' | git credential fill
 
 ---
 
-[السابق: SSH Keys](62-ssh-keys.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 64 قادم](README.md)
+[السابق: SSH Keys](62-ssh-keys.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 64](64-git-lfs.md)

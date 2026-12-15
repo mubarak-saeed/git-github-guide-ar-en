@@ -90,13 +90,13 @@
 
 ## ثامنًا: Large Files and Composite Projects
 
-64. Git LFS
-65. Submodules
-66. Subtree
-67. Sparse Checkout
-68. Partial Clone
-69. Shallow Clone
-70. Bare Repository
+64. [Git LFS](64-git-lfs.md)
+65. [Submodules](65-submodules.md)
+66. [Subtree](66-subtree.md)
+67. [Sparse Checkout](67-sparse-checkout.md)
+68. [Partial Clone](68-partial-clone.md)
+69. [Shallow Clone](69-shallow-clone.md)
+70. [Bare Repository](70-bare-repositories.md)
 
 ## تاسعًا: Advanced History
 
