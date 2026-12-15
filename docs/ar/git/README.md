@@ -59,12 +59,12 @@
 
 ## خامسًا: Tags and Releases
 
-42. Creating a Lightweight Tag
-43. Creating an Annotated Tag
-44. Pushing Tags
-45. Deleting a Tag Locally and Remotely
-46. Semantic Versioning
-47. Describing a Commit Relative to a Tag — `git describe`
+42. [Creating a Lightweight Tag](42-lightweight-tags.md)
+43. [Creating an Annotated Tag](43-annotated-tags.md)
+44. [Pushing Tags](44-pushing-tags.md)
+45. [Deleting a Tag Locally and Remotely](45-deleting-tags-locally-and-remotely.md)
+46. [Semantic Versioning](46-semantic-versioning.md)
+47. [Describing a Commit Relative to a Tag — `git describe`](47-describing-a-commit-relative-to-a-tag.md)
 
 ## سادسًا: البحث والفحص (Search and Inspection)
 
