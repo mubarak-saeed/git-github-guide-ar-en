@@ -33,17 +33,17 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 3. Undoing and fixing
 
-22. Unstaging a file — `git restore --staged`
-23. Discarding file changes — `git restore`
-24. Amending the last commit — `git commit --amend`
-25. Soft reset — `git reset --soft`
-26. Mixed reset — `git reset --mixed`
-27. Hard reset — `git reset --hard`
-28. Reverting a published commit — `git revert`
-29. Recovering lost commits — `git reflog`
-30. Cleaning untracked files — `git clean`
-31. Finding the commit that introduced a bug — `git bisect`
-32. Seeing who last changed each line — `git blame`
+22. [Unstaging a file — `git restore --staged`](22-unstaging-a-file.md)
+23. [Discarding file changes — `git restore`](23-discarding-file-changes.md)
+24. [Amending the last commit — `git commit --amend`](24-amending-the-last-commit.md)
+25. [Soft reset — `git reset --soft`](25-soft-reset.md)
+26. [Mixed reset — `git reset --mixed`](26-mixed-reset.md)
+27. [Hard reset — `git reset --hard`](27-hard-reset.md)
+28. [Reverting a published commit — `git revert`](28-reverting-a-published-commit.md)
+29. [Recovering lost commits — `git reflog`](29-recovering-lost-commits.md)
+30. [Cleaning untracked files — `git clean`](30-cleaning-untracked-files.md)
+31. [Finding the commit that introduced a bug — `git bisect`](31-finding-the-commit-that-introduced-a-bug.md)
+32. [Seeing who last changed each line — `git blame`](32-seeing-who-last-changed-each-line.md)
 
 ## 4. Remote repositories
 
