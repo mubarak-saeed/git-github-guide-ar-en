@@ -47,15 +47,15 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 4. Remote repositories
 
-33. Connecting a remote — `git remote`
-34. Fetching without merging — `git fetch`
-35. Pulling updates — `git pull`
-36. Pushing changes — `git push`
-37. Pushing a new branch — `git push -u origin branch`
-38. Deleting a remote branch
-39. Upstream branches
-40. Syncing a fork
-41. Safe force push — `git push --force-with-lease`
+33. [Connecting a remote — `git remote`](33-connecting-a-remote.md)
+34. [Fetching without merging — `git fetch`](34-fetching-without-merging.md)
+35. [Pulling updates — `git pull`](35-pulling-updates.md)
+36. [Pushing changes — `git push`](36-pushing-changes.md)
+37. [Pushing a new branch — `git push -u origin branch`](37-pushing-a-new-branch.md)
+38. [Deleting a remote branch](38-deleting-a-remote-branch.md)
+39. [Upstream branches](39-upstream-branches.md)
+40. [Syncing a fork](40-syncing-a-fork.md)
+41. [Safe force push — `git push --force-with-lease`](41-safe-force-push.md)
 
 ## 5. Tags and releases
 
