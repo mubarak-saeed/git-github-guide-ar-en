@@ -121,7 +121,7 @@ The `--cached` option removes the file from the index (staging area) only and ke
 3. Rename a file with `git mv`, and observe the `renamed` status in `git status` before committing.
 4. Show the file's history after the rename with `git log --follow --oneline -- <new-name>`.
 
-> **Next in the plan:** Lesson 13, "Creating Branches and Switching Between Them — `git branch` and `git switch`", is coming soon and will open the branches and merging section.
+> **Next:** Lesson 13 opens the branches and merging section.
 
 ## Official References
 
@@ -132,4 +132,4 @@ This lesson follows the official Git documentation:
 
 ---
 
-[Previous: Ignoring Files — `.gitignore`](11-ignoring-files.md) · [Index](README.md) · [Next in the plan: Git index — Lesson 13 coming soon](README.md)
+[Previous: Ignoring Files — `.gitignore`](11-ignoring-files.md) · [Index](README.md) · [Next: Creating and switching branches](13-creating-and-switching-branches.md)
