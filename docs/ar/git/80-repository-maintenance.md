@@ -112,4 +112,4 @@ git maintenance stop     # unregister the schedule
 
 ---
 
-[السابق: Archiving a Project Snapshot — `git archive`](79-archiving-a-project-snapshot.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 81 قادم](README.md)
+[السابق: Archiving a Project Snapshot — `git archive`](79-archiving-a-project-snapshot.md) · [فهرس مسار Git](README.md) · [التالي: Git Flow](81-git-flow.md)
