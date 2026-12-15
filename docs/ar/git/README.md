@@ -78,15 +78,15 @@
 
 ## سابعًا: إعدادات المشروع (Project Configuration)
 
-55. File Attributes — `.gitattributes`
-56. Line Endings: LF and CRLF
-57. Git Hooks
-58. Commit Message Template
-59. Git Aliases
-60. Directory-specific Configuration — Conditional Includes
-61. Signing Commits and Tags
-62. SSH Keys
-63. Credential Helpers
+55. [File Attributes — `.gitattributes`](55-file-attributes.md)
+56. [Line Endings: LF and CRLF](56-line-endings.md)
+57. [Git Hooks](57-git-hooks.md)
+58. [Commit Message Template](58-commit-message-templates.md)
+59. [Git Aliases](59-git-aliases.md)
+60. [Directory-specific Configuration — Conditional Includes](60-directory-specific-configuration.md)
+61. [Signing Commits and Tags](61-signing-commits-and-tags.md)
+62. [SSH Keys](62-ssh-keys.md)
+63. [Credential Helpers](63-credential-helpers.md)
 
 ## ثامنًا: Large Files and Composite Projects
 
