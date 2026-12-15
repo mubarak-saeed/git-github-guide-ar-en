@@ -113,16 +113,16 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 10. Professional workflows
 
-81. Git Flow
-82. GitHub Flow
-83. Trunk-based development
-84. Feature branches
-85. Release branches
-86. Hotfix branches
-87. Atomic commits
-88. Conventional Commits
-89. Reviewing changes before committing
-90. Never committing secrets
+81. [Git Flow](81-git-flow.md)
+82. [GitHub Flow](82-github-flow.md)
+83. [Trunk-based development](83-trunk-based-development.md)
+84. [Feature branches](84-feature-branches.md)
+85. [Release branches](85-release-branches.md)
+86. [Hotfix branches](86-hotfix-branches.md)
+87. [Atomic commits](87-atomic-commits.md)
+88. [Conventional Commits](88-conventional-commits.md)
+89. [Reviewing changes before committing](89-reviewing-changes-before-committing.md)
+90. [Never committing secrets](90-never-committing-secrets.md)
 
 ---
 
