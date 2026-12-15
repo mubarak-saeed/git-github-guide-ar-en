@@ -113,16 +113,16 @@
 
 ## عاشرًا: سير العمل الاحترافي (Professional Workflows)
 
-81. Git Flow
-82. GitHub Flow
-83. Trunk-Based Development
-84. Feature Branches
-85. Release Branches
-86. Hotfix Branches
-87. Atomic Commits
-88. Conventional Commits
-89. Reviewing Staged Changes Before a Commit
-90. Never Pushing Secrets
+81. [Git Flow](81-git-flow.md)
+82. [GitHub Flow](82-github-flow.md)
+83. [Trunk-Based Development](83-trunk-based-development.md)
+84. [Feature Branches](84-feature-branches.md)
+85. [Release Branches](85-release-branches.md)
+86. [Hotfix Branches](86-hotfix-branches.md)
+87. [Atomic Commits](87-atomic-commits.md)
+88. [Conventional Commits](88-conventional-commits.md)
+89. [Reviewing Staged Changes Before a Commit](89-reviewing-changes-before-committing.md)
+90. [Never Pushing Secrets](90-never-committing-secrets.md)
 
 ---
 
