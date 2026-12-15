@@ -121,4 +121,4 @@ git push --force-with-lease=feature/login:<expected-commit>
 
 ---
 
-[السابق: مزامنة Fork](40-syncing-a-fork.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 42 قادم](README.md)
+[السابق: مزامنة Fork](40-syncing-a-fork.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 42](42-lightweight-tags.md)
