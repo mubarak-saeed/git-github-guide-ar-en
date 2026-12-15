@@ -100,16 +100,16 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 9. Advanced history
 
-71. Rewriting history
-72. Changing a commit author or date
-73. Squashing commits
-74. Splitting a large commit
-75. Removing a sensitive file from all history — `git filter-repo`
-76. Replacing a commit temporarily — `git replace`
-77. Commit notes — `git notes`
-78. Bundling and transferring a repository — `git bundle`
-79. Archiving a project snapshot — `git archive`
-80. Repository maintenance — `git gc` and `git prune`
+71. [Rewriting history](71-rewriting-history.md)
+72. [Changing a commit author or date](72-changing-a-commit-author-or-date.md)
+73. [Squashing commits](73-squashing-commits.md)
+74. [Splitting a large commit](74-splitting-a-large-commit.md)
+75. [Removing a sensitive file from all history — `git filter-repo`](75-removing-a-sensitive-file-from-all-history.md)
+76. [Replacing a commit temporarily — `git replace`](76-replacing-a-commit-temporarily.md)
+77. [Commit notes — `git notes`](77-commit-notes.md)
+78. [Bundling and transferring a repository — `git bundle`](78-bundling-and-transferring-a-repository.md)
+79. [Archiving a project snapshot — `git archive`](79-archiving-a-project-snapshot.md)
+80. [Repository maintenance — `git gc` and `git prune`](80-repository-maintenance.md)
 
 ## 10. Professional workflows
 
