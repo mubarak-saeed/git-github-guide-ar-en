@@ -90,13 +90,13 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 8. Large files and composite projects
 
-64. Git LFS
-65. Submodules
-66. Subtree
-67. Sparse checkout
-68. Partial clone
-69. Shallow clone
-70. Bare repositories
+64. [Git LFS](64-git-lfs.md)
+65. [Submodules](65-submodules.md)
+66. [Subtree](66-subtree.md)
+67. [Sparse checkout](67-sparse-checkout.md)
+68. [Partial clone](68-partial-clone.md)
+69. [Shallow clone](69-shallow-clone.md)
+70. [Bare repositories](70-bare-repositories.md)
 
 ## 9. Advanced history
 
