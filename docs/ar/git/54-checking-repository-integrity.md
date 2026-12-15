@@ -144,4 +144,4 @@ flowchart LR
 
 ---
 
-[السابق: إحصائيات التغييرات — `git diff --stat`](53-change-statistics.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 55 قادم](README.md)
+[السابق: إحصائيات التغييرات — `git diff --stat`](53-change-statistics.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 55](55-file-attributes.md)
