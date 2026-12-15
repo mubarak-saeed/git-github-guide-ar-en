@@ -133,4 +133,4 @@ git commit -m "chore: stop tracking env file"
 
 ---
 
-[السابق: تجاهل الملفات — `.gitignore`](11-ignoring-files.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 13 قادم](README.md)
+[السابق: تجاهل الملفات — `.gitignore`](11-ignoring-files.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 13](13-creating-and-switching-branches.md)
