@@ -1,0 +1,129 @@
+# فهرس مسار Git
+
+هذا الفهرس يعرض خطة مواضيع Git المعتمدة مرتبة تعليميًا من الصفر إلى الاحتراف. الشرح بالعربية، وكل المصطلحات التقنية بالإنجليزية مثل Repository وBranch وCommit وPull Request وMerge وStaging Area؛ وإن كُتب مصطلح بالعربية فيوضع المقابل الإنجليزي بين قوسين بجانبه. ستُضاف الدروس تباعًا، وسيتحول كل موضوع إلى رابط عند اكتمال درسه.
+
+[الصفحة الرئيسية](../../../README.ar.md) · [فهرس GitHub](../github/README.md) · [English index](../../en/git/README.md)
+
+## أولًا: الأساسيات (Basics)
+
+1. Installation and Configuration — `git config`
+2. Creating a Repository — `git init`
+3. Cloning a Repository — `git clone`
+4. Checking File Status — `git status`
+5. Staging Files in the Staging Area — `git add`
+6. Creating a Commit — `git commit`
+7. Commit Messages and Conventional Commits
+8. Viewing Differences (Diff) — `git diff`
+9. Viewing History — `git log`
+10. Viewing a Commit or File — `git show`
+11. Ignoring Files — `.gitignore`
+12. Removing and Moving Files — `git rm` و`git mv`
+
+## ثانيًا: Branches and Merge
+
+13. Creating and Switching Branches — `git branch` و`git switch`
+14. Merging Branches — `git merge`
+15. Resolving Merge Conflicts
+16. Reordering History with Rebase — `git rebase`
+17. Interactive Rebase
+18. Cherry-picking a Commit — `git cherry-pick`
+19. Working on Multiple Branches with Worktree — `git worktree`
+20. Stashing Work Temporarily — `git stash`
+21. Restoring a Stash — `git stash pop/apply`
+
+## ثالثًا: التراجع والإصلاح (Undo and Recovery)
+
+22. Unstaging a File — `git restore --staged`
+23. Discarding File Changes — `git restore`
+24. Amending the Latest Commit — `git commit --amend`
+25. Undoing a Commit While Keeping Changes — `git reset --soft`
+26. Undoing a Commit and Staging — `git reset --mixed`
+27. Undoing a Commit and Changes — `git reset --hard`
+28. Reverting a Published Commit — `git revert`
+29. Recovering Lost Commits — `git reflog`
+30. Cleaning Untracked Files — `git clean`
+31. Finding the Commit That Caused a Bug — `git bisect`
+32. Finding Who Last Changed Each Line — `git blame`
+
+## رابعًا: Remote Repositories
+
+33. Connecting a Remote Repository — `git remote`
+34. Fetching Updates Without Merging — `git fetch`
+35. Fetching and Merging Updates — `git pull`
+36. Pushing Changes — `git push`
+37. Pushing a New Branch — `git push -u origin branch`
+38. Deleting a Remote Branch
+39. Tracking Remote Branches — Upstream Branches
+40. Syncing a Fork
+41. Safe Force Push — `git push --force-with-lease`
+
+## خامسًا: Tags and Releases
+
+42. Creating a Lightweight Tag
+43. Creating an Annotated Tag
+44. Pushing Tags
+45. Deleting a Tag Locally and Remotely
+46. Semantic Versioning
+47. Describing a Commit Relative to a Tag — `git describe`
+
+## سادسًا: البحث والفحص (Search and Inspection)
+
+48. Searching Code — `git grep`
+49. Searching History — `git log -S` و`git log -G`
+50. History of a Specific File
+51. Comparing Branches or Commits
+52. Viewing the Branch Graph
+53. Change Statistics — `git diff --stat`
+54. Checking Repository Integrity — `git fsck`
+
+## سابعًا: إعدادات المشروع (Project Configuration)
+
+55. File Attributes — `.gitattributes`
+56. Line Endings: LF and CRLF
+57. Git Hooks
+58. Commit Message Template
+59. Git Aliases
+60. Directory-specific Configuration — Conditional Includes
+61. Signing Commits and Tags
+62. SSH Keys
+63. Credential Helpers
+
+## ثامنًا: Large Files and Composite Projects
+
+64. Git LFS
+65. Submodules
+66. Subtree
+67. Sparse Checkout
+68. Partial Clone
+69. Shallow Clone
+70. Bare Repository
+
+## تاسعًا: Advanced History
+
+71. Rewriting History
+72. Changing the Author or Commit Date
+73. Squashing Multiple Commits — Squash
+74. Splitting a Large Commit
+75. Removing a Sensitive File from All History — `git filter-repo`
+76. Temporarily Replacing a Commit — `git replace`
+77. Commit Notes — `git notes`
+78. Bundling and Transferring a Repository — `git bundle`
+79. Archiving a Project Snapshot — `git archive`
+80. Repository Maintenance and Cleanup — `git gc` و`git prune`
+
+## عاشرًا: سير العمل الاحترافي (Professional Workflows)
+
+81. Git Flow
+82. GitHub Flow
+83. Trunk-Based Development
+84. Feature Branches
+85. Release Branches
+86. Hotfix Branches
+87. Atomic Commits
+88. Conventional Commits
+89. Reviewing Staged Changes Before a Commit
+90. Never Pushing Secrets
+
+---
+
+[الصفحة الرئيسية](../../../README.ar.md) · [التالي في الخطة: فهرس GitHub](../github/README.md)
