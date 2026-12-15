@@ -6,18 +6,18 @@
 
 ## أولًا: الأساسيات (Basics)
 
-1. Installation and Configuration — `git config`
-2. Creating a Repository — `git init`
-3. Cloning a Repository — `git clone`
-4. Checking File Status — `git status`
-5. Staging Files in the Staging Area — `git add`
-6. Creating a Commit — `git commit`
-7. Commit Messages and Conventional Commits
-8. Viewing Differences (Diff) — `git diff`
-9. Viewing History — `git log`
-10. Viewing a Commit or File — `git show`
-11. Ignoring Files — `.gitignore`
-12. Removing and Moving Files — `git rm` و`git mv`
+1. [Installation and Configuration — `git config`](01-installation-and-configuration.md)
+2. [Creating a Repository — `git init`](02-creating-a-repository.md)
+3. [Cloning a Repository — `git clone`](03-cloning-a-repository.md)
+4. [Checking File Status — `git status`](04-checking-file-status.md)
+5. [Staging Files in the Staging Area — `git add`](05-staging-files.md)
+6. [Creating a Commit — `git commit`](06-saving-changes.md)
+7. [Commit Messages and Conventional Commits](07-commit-messages.md)
+8. [Viewing Differences (Diff) — `git diff`](08-viewing-differences.md)
+9. [Viewing History — `git log`](09-viewing-history.md)
+10. [Viewing a Commit or File — `git show`](10-viewing-a-commit-or-file.md)
+11. [Ignoring Files — `.gitignore`](11-ignoring-files.md)
+12. [Removing and Moving Files — `git rm` و`git mv`](12-removing-and-moving-files.md)
 
 ## ثانيًا: Branches and Merge
 
