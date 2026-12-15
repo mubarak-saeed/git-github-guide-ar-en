@@ -105,4 +105,4 @@ flowchart LR
 
 ---
 
-[السابق: العثور على الـCommit الذي أدخل خطأ — `git bisect`](31-finding-the-commit-that-introduced-a-bug.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 33 قادم](README.md)
+[السابق: العثور على الـCommit الذي أدخل خطأ — `git bisect`](31-finding-the-commit-that-introduced-a-bug.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 33](33-connecting-a-remote.md)
