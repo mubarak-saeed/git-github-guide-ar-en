@@ -33,17 +33,17 @@
 
 ## ثالثًا: التراجع والإصلاح (Undo and Recovery)
 
-22. Unstaging a File — `git restore --staged`
-23. Discarding File Changes — `git restore`
-24. Amending the Latest Commit — `git commit --amend`
-25. Undoing a Commit While Keeping Changes — `git reset --soft`
-26. Undoing a Commit and Staging — `git reset --mixed`
-27. Undoing a Commit and Changes — `git reset --hard`
-28. Reverting a Published Commit — `git revert`
-29. Recovering Lost Commits — `git reflog`
-30. Cleaning Untracked Files — `git clean`
-31. Finding the Commit That Caused a Bug — `git bisect`
-32. Finding Who Last Changed Each Line — `git blame`
+22. [Unstaging a File — `git restore --staged`](22-unstaging-a-file.md)
+23. [Discarding File Changes — `git restore`](23-discarding-file-changes.md)
+24. [Amending the Latest Commit — `git commit --amend`](24-amending-the-last-commit.md)
+25. [Undoing a Commit While Keeping Changes — `git reset --soft`](25-soft-reset.md)
+26. [Undoing a Commit and Staging — `git reset --mixed`](26-mixed-reset.md)
+27. [Undoing a Commit and Changes — `git reset --hard`](27-hard-reset.md)
+28. [Reverting a Published Commit — `git revert`](28-reverting-a-published-commit.md)
+29. [Recovering Lost Commits — `git reflog`](29-recovering-lost-commits.md)
+30. [Cleaning Untracked Files — `git clean`](30-cleaning-untracked-files.md)
+31. [Finding the Commit That Caused a Bug — `git bisect`](31-finding-the-commit-that-introduced-a-bug.md)
+32. [Finding Who Last Changed Each Line — `git blame`](32-seeing-who-last-changed-each-line.md)
 
 ## رابعًا: Remote Repositories
 
