@@ -21,15 +21,15 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 2. Branches and merging
 
-13. Creating and switching branches — `git branch` and `git switch`
-14. Merging branches — `git merge`
-15. Resolving merge conflicts
-16. Rebasing history — `git rebase`
-17. Interactive rebase
-18. Cherry-picking a commit — `git cherry-pick`
-19. Working with multiple worktrees — `git worktree`
-20. Stashing work in progress — `git stash`
-21. Restoring stashed work — `git stash pop/apply`
+13. [Creating and switching branches — `git branch` and `git switch`](13-creating-and-switching-branches.md)
+14. [Merging branches — `git merge`](14-merging-branches.md)
+15. [Resolving merge conflicts](15-resolving-merge-conflicts.md)
+16. [Rebasing history — `git rebase`](16-rebasing-history.md)
+17. [Interactive rebase](17-interactive-rebase.md)
+18. [Cherry-picking a commit — `git cherry-pick`](18-cherry-picking-a-commit.md)
+19. [Working with multiple worktrees — `git worktree`](19-working-with-multiple-worktrees.md)
+20. [Stashing work in progress — `git stash`](20-stashing-work-in-progress.md)
+21. [Restoring stashed work — `git stash pop/apply`](21-restoring-stashed-work.md)
 
 ## 3. Undoing and fixing
 
