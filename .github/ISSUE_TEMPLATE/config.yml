@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General questions and discussions
+    url: https://github.com/mubarak-saeed/git-github-guide-ar-en/discussions
+    about: Use Discussions for general questions and ideas that are not a specific lesson or a clear error.
+  - name: Contributing guide
+    url: https://github.com/mubarak-saeed/git-github-guide-ar-en/blob/main/CONTRIBUTING.md
+    about: Read the workflow and lesson writing style before opening an Issue or Pull Request.
+  - name: Private security reporting
+    url: https://github.com/mubarak-saeed/git-github-guide-ar-en/security/advisories/new
+    about: Report vulnerabilities or leaked secrets privately; do not publish their details in a public Issue.

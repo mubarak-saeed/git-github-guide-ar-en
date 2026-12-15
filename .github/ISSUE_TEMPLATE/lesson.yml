@@ -1,0 +1,87 @@
+name: Lesson proposal or content improvement
+description: Propose a new lesson or an improvement to an existing explanation in the Git & GitHub Guide
+title: "[Lesson]: "
+labels:
+  - documentation
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to the guide. Fill in the fields below so the lesson scope is clear before work starts.
+        Read the [contributing guide](https://github.com/mubarak-saeed/git-github-guide-ar-en/blob/main/CONTRIBUTING.md) and search the existing Issues so work is not duplicated.
+  - type: dropdown
+    id: track
+    attributes:
+      label: Path
+      description: Choose the path this lesson belongs to.
+      options:
+        - Git
+        - GitHub
+        - Git and GitHub together
+        - General project improvement
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      description: English is the official primary version; the Arabic version follows it with the same structure and order.
+      options:
+        - English
+        - Arabic
+        - English and Arabic
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Lesson or topic title
+      description: Write a short, clear title.
+      placeholder: "Example: Creating and switching Branches"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What will the reader learn?
+      description: Describe the expected learning outcome after reading the lesson and doing the exercise.
+      placeholder: "After this lesson, the reader will be able to..."
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Proposed lesson outline
+      description: List the main headings or steps, and the practical example or commands the lesson will include.
+      placeholder: |
+        1. What is the concept?
+        2. Why do we need it?
+        3. Practical example
+        4. Common mistakes
+        5. Small exercise
+    validations:
+      required: true
+  - type: textarea
+    id: placement
+    attributes:
+      label: Placement in the guide
+      description: Name the section and the previous and next lessons if you know them, or leave this empty if you are not sure.
+      placeholder: "Example: Git path, Branches and merging section, after the Commit basics lesson"
+  - type: textarea
+    id: assets
+    attributes:
+      label: Images, diagrams, and links
+      description: Mention proposed images or diagrams, and direct GitHub feature links or official sources if any.
+      placeholder: "Example: A diagram showing main branching into feature, and a link to the Actions tab"
+  - type: checkboxes
+    id: readiness
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing Issues and did not find duplicate work.
+          required: true
+        - label: The explanation will be in my own words, and I will not copy copyrighted text.
+          required: true
+        - label: I agree to publish my contribution under the project's MIT License.
+          required: true
