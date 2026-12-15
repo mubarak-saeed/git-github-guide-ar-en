@@ -68,13 +68,13 @@
 
 ## سادسًا: البحث والفحص (Search and Inspection)
 
-48. Searching Code — `git grep`
-49. Searching History — `git log -S` و`git log -G`
-50. History of a Specific File
-51. Comparing Branches or Commits
-52. Viewing the Branch Graph
-53. Change Statistics — `git diff --stat`
-54. Checking Repository Integrity — `git fsck`
+48. [Searching Code — `git grep`](48-searching-code.md)
+49. [Searching History — `git log -S` و`git log -G`](49-searching-history.md)
+50. [History of a Specific File](50-history-of-a-specific-file.md)
+51. [Comparing Branches or Commits](51-comparing-branches-or-commits.md)
+52. [Viewing the Branch Graph](52-viewing-the-branch-graph.md)
+53. [Change Statistics — `git diff --stat`](53-change-statistics.md)
+54. [Checking Repository Integrity — `git fsck`](54-checking-repository-integrity.md)
 
 ## سابعًا: إعدادات المشروع (Project Configuration)
 
