@@ -78,15 +78,15 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 7. Project configuration
 
-55. File attributes — `.gitattributes`
-56. Line endings: LF and CRLF
-57. Git hooks
-58. Commit message templates
-59. Git aliases
-60. Directory-specific configuration — conditional includes
-61. Signing commits and tags
-62. SSH keys
-63. Credential helpers
+55. [File attributes — `.gitattributes`](55-file-attributes.md)
+56. [Line endings: LF and CRLF](56-line-endings.md)
+57. [Git hooks](57-git-hooks.md)
+58. [Commit message templates](58-commit-message-templates.md)
+59. [Git aliases](59-git-aliases.md)
+60. [Directory-specific configuration — conditional includes](60-directory-specific-configuration.md)
+61. [Signing commits and tags](61-signing-commits-and-tags.md)
+62. [SSH keys](62-ssh-keys.md)
+63. [Credential helpers](63-credential-helpers.md)
 
 ## 8. Large files and composite projects
 
