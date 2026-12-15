@@ -1,0 +1,72 @@
+name: Bug report
+description: Report an error in an explanation, link, image, or example in the guide
+title: "[Bug]: "
+labels:
+  - bug
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for letting us know. Describe the error precisely so we can verify and fix it.
+        Do not include passwords, API keys, or any sensitive personal data in this report.
+  - type: dropdown
+    id: error-type
+    attributes:
+      label: Error type
+      options:
+        - Incorrect information or explanation
+        - Broken link
+        - Image or diagram not showing
+        - Command or example not working
+        - Spelling or formatting error
+        - Navigation problem between lessons
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location of the error
+      description: Add the page link or file path, and the heading or line if possible.
+      placeholder: "Example: docs/en/github/README.md — Automation and CI/CD section"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What is there now?
+      description: Copy the incorrect text or command, or describe what you see.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What is correct or expected?
+      description: Explain the suggested correction, and cite an official source if the error is technical.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Add steps when needed, especially for commands, links, and images.
+      placeholder: |
+        1. Open...
+        2. Click...
+        3. Notice...
+  - type: input
+    id: environment
+    attributes:
+      label: Environment, if relevant
+      description: Operating system, browser, and Git version if the error is related to them.
+      placeholder: "Example: Windows 11, Chrome, Git 2.x"
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing Issues and did not find the same report.
+          required: true
+        - label: I did not include any passwords, keys, or sensitive personal data.
+          required: true
