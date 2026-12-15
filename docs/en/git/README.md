@@ -59,12 +59,12 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 5. Tags and releases
 
-42. Lightweight tags
-43. Annotated tags
-44. Pushing tags
-45. Deleting tags locally and remotely
-46. Semantic Versioning
-47. Describing a commit relative to a tag — `git describe`
+42. [Lightweight tags](42-lightweight-tags.md)
+43. [Annotated tags](43-annotated-tags.md)
+44. [Pushing tags](44-pushing-tags.md)
+45. [Deleting tags locally and remotely](45-deleting-tags-locally-and-remotely.md)
+46. [Semantic Versioning](46-semantic-versioning.md)
+47. [Describing a commit relative to a tag — `git describe`](47-describing-a-commit-relative-to-a-tag.md)
 
 ## 6. Searching and inspecting
 
