@@ -100,16 +100,16 @@
 
 ## تاسعًا: Advanced History
 
-71. Rewriting History
-72. Changing the Author or Commit Date
-73. Squashing Multiple Commits — Squash
-74. Splitting a Large Commit
-75. Removing a Sensitive File from All History — `git filter-repo`
-76. Temporarily Replacing a Commit — `git replace`
-77. Commit Notes — `git notes`
-78. Bundling and Transferring a Repository — `git bundle`
-79. Archiving a Project Snapshot — `git archive`
-80. Repository Maintenance and Cleanup — `git gc` و`git prune`
+71. [Rewriting History](71-rewriting-history.md)
+72. [Changing the Author or Commit Date](72-changing-a-commit-author-or-date.md)
+73. [Squashing Multiple Commits — Squash](73-squashing-commits.md)
+74. [Splitting a Large Commit](74-splitting-a-large-commit.md)
+75. [Removing a Sensitive File from All History — `git filter-repo`](75-removing-a-sensitive-file-from-all-history.md)
+76. [Temporarily Replacing a Commit — `git replace`](76-replacing-a-commit-temporarily.md)
+77. [Commit Notes — `git notes`](77-commit-notes.md)
+78. [Bundling and Transferring a Repository — `git bundle`](78-bundling-and-transferring-a-repository.md)
+79. [Archiving a Project Snapshot — `git archive`](79-archiving-a-project-snapshot.md)
+80. [Repository Maintenance and Cleanup — `git gc` و`git prune`](80-repository-maintenance.md)
 
 ## عاشرًا: سير العمل الاحترافي (Professional Workflows)
 
