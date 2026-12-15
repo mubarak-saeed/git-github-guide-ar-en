@@ -126,4 +126,4 @@ flowchart LR
 
 ---
 
-[السابق: حفظ العمل مؤقتًا — `git stash`](20-stashing-work-in-progress.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 22 قادم](README.md)
+[السابق: حفظ العمل مؤقتًا — `git stash`](20-stashing-work-in-progress.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 22](22-unstaging-a-file.md)
