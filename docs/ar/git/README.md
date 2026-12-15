@@ -47,15 +47,15 @@
 
 ## رابعًا: Remote Repositories
 
-33. Connecting a Remote Repository — `git remote`
-34. Fetching Updates Without Merging — `git fetch`
-35. Fetching and Merging Updates — `git pull`
-36. Pushing Changes — `git push`
-37. Pushing a New Branch — `git push -u origin branch`
-38. Deleting a Remote Branch
-39. Tracking Remote Branches — Upstream Branches
-40. Syncing a Fork
-41. Safe Force Push — `git push --force-with-lease`
+33. [Connecting a Remote Repository — `git remote`](33-connecting-a-remote.md)
+34. [Fetching Updates Without Merging — `git fetch`](34-fetching-without-merging.md)
+35. [Fetching and Merging Updates — `git pull`](35-pulling-updates.md)
+36. [Pushing Changes — `git push`](36-pushing-changes.md)
+37. [Pushing a New Branch — `git push -u origin branch`](37-pushing-a-new-branch.md)
+38. [Deleting a Remote Branch](38-deleting-a-remote-branch.md)
+39. [Tracking Remote Branches — Upstream Branches](39-upstream-branches.md)
+40. [Syncing a Fork](40-syncing-a-fork.md)
+41. [Safe Force Push — `git push --force-with-lease`](41-safe-force-push.md)
 
 ## خامسًا: Tags and Releases
 
