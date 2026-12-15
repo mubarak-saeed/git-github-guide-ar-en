@@ -1,0 +1,129 @@
+# Git Path Index
+
+This index shows the approved Git content plan in learning order, from beginner to professional. Lessons will be added gradually, and each topic will become a link when its lesson is complete.
+
+[Home](../../../README.md) · [GitHub index](../github/README.md) · [الفهرس العربي](../../ar/git/README.md)
+
+## 1. Basics
+
+1. [Installation and configuration — `git config`](01-installation-and-configuration.md)
+2. [Creating a repository — `git init`](02-creating-a-repository.md)
+3. [Cloning a repository — `git clone`](03-cloning-a-repository.md)
+4. [Checking file status — `git status`](04-checking-file-status.md)
+5. [Staging files — `git add`](05-staging-files.md)
+6. [Saving changes — `git commit`](06-saving-changes.md)
+7. [Commit messages and Conventional Commits](07-commit-messages.md)
+8. [Viewing differences — `git diff`](08-viewing-differences.md)
+9. [Viewing history — `git log`](09-viewing-history.md)
+10. [Viewing a commit or file — `git show`](10-viewing-a-commit-or-file.md)
+11. [Ignoring files — `.gitignore`](11-ignoring-files.md)
+12. [Removing and moving files — `git rm` and `git mv`](12-removing-and-moving-files.md)
+
+## 2. Branches and merging
+
+13. Creating and switching branches — `git branch` and `git switch`
+14. Merging branches — `git merge`
+15. Resolving merge conflicts
+16. Rebasing history — `git rebase`
+17. Interactive rebase
+18. Cherry-picking a commit — `git cherry-pick`
+19. Working with multiple worktrees — `git worktree`
+20. Stashing work in progress — `git stash`
+21. Restoring stashed work — `git stash pop/apply`
+
+## 3. Undoing and fixing
+
+22. Unstaging a file — `git restore --staged`
+23. Discarding file changes — `git restore`
+24. Amending the last commit — `git commit --amend`
+25. Soft reset — `git reset --soft`
+26. Mixed reset — `git reset --mixed`
+27. Hard reset — `git reset --hard`
+28. Reverting a published commit — `git revert`
+29. Recovering lost commits — `git reflog`
+30. Cleaning untracked files — `git clean`
+31. Finding the commit that introduced a bug — `git bisect`
+32. Seeing who last changed each line — `git blame`
+
+## 4. Remote repositories
+
+33. Connecting a remote — `git remote`
+34. Fetching without merging — `git fetch`
+35. Pulling updates — `git pull`
+36. Pushing changes — `git push`
+37. Pushing a new branch — `git push -u origin branch`
+38. Deleting a remote branch
+39. Upstream branches
+40. Syncing a fork
+41. Safe force push — `git push --force-with-lease`
+
+## 5. Tags and releases
+
+42. Lightweight tags
+43. Annotated tags
+44. Pushing tags
+45. Deleting tags locally and remotely
+46. Semantic Versioning
+47. Describing a commit relative to a tag — `git describe`
+
+## 6. Searching and inspecting
+
+48. Searching code — `git grep`
+49. Searching history — `git log -S` and `git log -G`
+50. History of a specific file
+51. Comparing branches or commits
+52. Viewing the branch graph
+53. Change statistics — `git diff --stat`
+54. Checking repository integrity — `git fsck`
+
+## 7. Project configuration
+
+55. File attributes — `.gitattributes`
+56. Line endings: LF and CRLF
+57. Git hooks
+58. Commit message templates
+59. Git aliases
+60. Directory-specific configuration — conditional includes
+61. Signing commits and tags
+62. SSH keys
+63. Credential helpers
+
+## 8. Large files and composite projects
+
+64. Git LFS
+65. Submodules
+66. Subtree
+67. Sparse checkout
+68. Partial clone
+69. Shallow clone
+70. Bare repositories
+
+## 9. Advanced history
+
+71. Rewriting history
+72. Changing a commit author or date
+73. Squashing commits
+74. Splitting a large commit
+75. Removing a sensitive file from all history — `git filter-repo`
+76. Replacing a commit temporarily — `git replace`
+77. Commit notes — `git notes`
+78. Bundling and transferring a repository — `git bundle`
+79. Archiving a project snapshot — `git archive`
+80. Repository maintenance — `git gc` and `git prune`
+
+## 10. Professional workflows
+
+81. Git Flow
+82. GitHub Flow
+83. Trunk-based development
+84. Feature branches
+85. Release branches
+86. Hotfix branches
+87. Atomic commits
+88. Conventional Commits
+89. Reviewing changes before committing
+90. Never committing secrets
+
+---
+
+[Home](../../../README.md) · [Next in the plan: GitHub index](../github/README.md)
