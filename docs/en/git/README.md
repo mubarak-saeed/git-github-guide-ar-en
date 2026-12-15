@@ -68,13 +68,13 @@ This index shows the approved Git content plan in learning order, from beginner 
 
 ## 6. Searching and inspecting
 
-48. Searching code — `git grep`
-49. Searching history — `git log -S` and `git log -G`
-50. History of a specific file
-51. Comparing branches or commits
-52. Viewing the branch graph
-53. Change statistics — `git diff --stat`
-54. Checking repository integrity — `git fsck`
+48. [Searching code — `git grep`](48-searching-code.md)
+49. [Searching history — `git log -S` and `git log -G`](49-searching-history.md)
+50. [History of a specific file](50-history-of-a-specific-file.md)
+51. [Comparing branches or commits](51-comparing-branches-or-commits.md)
+52. [Viewing the branch graph](52-viewing-the-branch-graph.md)
+53. [Change statistics — `git diff --stat`](53-change-statistics.md)
+54. [Checking repository integrity — `git fsck`](54-checking-repository-integrity.md)
 
 ## 7. Project configuration
 
