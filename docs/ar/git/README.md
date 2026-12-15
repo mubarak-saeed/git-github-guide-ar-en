@@ -21,15 +21,15 @@
 
 ## ثانيًا: Branches and Merge
 
-13. Creating and Switching Branches — `git branch` و`git switch`
-14. Merging Branches — `git merge`
-15. Resolving Merge Conflicts
-16. Reordering History with Rebase — `git rebase`
-17. Interactive Rebase
-18. Cherry-picking a Commit — `git cherry-pick`
-19. Working on Multiple Branches with Worktree — `git worktree`
-20. Stashing Work Temporarily — `git stash`
-21. Restoring a Stash — `git stash pop/apply`
+13. [Creating and Switching Branches — `git branch` و`git switch`](13-creating-and-switching-branches.md)
+14. [Merging Branches — `git merge`](14-merging-branches.md)
+15. [Resolving Merge Conflicts](15-resolving-merge-conflicts.md)
+16. [Reordering History with Rebase — `git rebase`](16-rebasing-history.md)
+17. [Interactive Rebase](17-interactive-rebase.md)
+18. [Cherry-picking a Commit — `git cherry-pick`](18-cherry-picking-a-commit.md)
+19. [Working on Multiple Branches with Worktree — `git worktree`](19-working-with-multiple-worktrees.md)
+20. [Stashing Work Temporarily — `git stash`](20-stashing-work-in-progress.md)
+21. [Restoring a Stash — `git stash pop/apply`](21-restoring-stashed-work.md)
 
 ## ثالثًا: التراجع والإصلاح (Undo and Recovery)
 
