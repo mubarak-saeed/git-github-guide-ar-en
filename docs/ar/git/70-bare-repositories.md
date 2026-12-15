@@ -115,4 +115,4 @@ git clone --mirror https://github.com/example/project.git
 
 ---
 
-[السابق: Shallow Clone](69-shallow-clone.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 71 قادم](README.md)
+[السابق: Shallow Clone](69-shallow-clone.md) · [فهرس مسار Git](README.md) · [التالي: Rewriting History](71-rewriting-history.md)
