@@ -123,4 +123,4 @@ git describe --tags v1.0.0^{commit}
 
 ---
 
-[السابق: Semantic Versioning](46-semantic-versioning.md) · [فهرس مسار Git](README.md) · [التالي في الخطة: فهرس مسار Git — الدرس 48 قادم](README.md)
+[السابق: Semantic Versioning](46-semantic-versioning.md) · [فهرس مسار Git](README.md) · [التالي: الدرس 48](48-searching-code.md)
